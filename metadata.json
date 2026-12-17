@@ -1,0 +1,10 @@
+{
+  "name": "Bài 17: Dấu của tam thức bậc hai",
+  "description": "Ứng dụng học tập song ngữ Việt – Anh môn Toán 10 (Kết nối tri thức) Bài 17: Dấu của tam thức bậc hai, với đồ thị tương tác, SGK tương tác, luyện tập và gia sư AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

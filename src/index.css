@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: "Noto Sans", system-ui, -apple-system, sans-serif;
+  }
+  body {
+    overflow-x: hidden;
+  }
+}
+
+.katex {
+  font-size: 1.05em;
+}
+
+.katex-display {
+  margin: 0.5em 0;
+}
+
+.ipa {
+  font-family: "Noto Sans", "Charis SIL", "Gentium Plus", "Doulos SIL", "DejaVu Sans", "Segoe UI", "Arial Unicode MS", sans-serif;
+  font-style: normal;
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0;
+  letter-spacing: 0.01em;
+  font-size: 1.05em;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #formula-print-area,
+  #formula-print-area * {
+    visibility: visible;
+  }
+  #formula-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: white !important;
+    color: black !important;
+    padding: 16px !important;
+    font-size: 11px !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
